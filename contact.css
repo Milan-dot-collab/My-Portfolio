@@ -1,0 +1,315 @@
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html{
+            scroll-behavior: smooth;
+        }
+        body{
+            background-image: url("./Images/Background\ Image.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            background-attachment:fixed;
+            font-family: Arial, sans-serif;
+            color: white;
+            overflow: auto;
+        }
+        .navbar{
+            left: 0;
+           width: 100%;
+            background:rgb(121, 215, 247);
+        }
+        .navbar {
+        width: 100%;
+        color: white;
+        padding: 1rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        }
+        .navbar a {
+        color: white;
+        margin-left: 1rem;
+        text-decoration: none;
+        }
+        .sticky {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        }
+        .navbar ul{
+           list-style: none;
+           display: flex;
+        }
+        .navbar li{
+            margin-left: 20px;
+            margin-right: 20px;
+        }
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 1.25px;
+            font-size: 1rem;
+            padding: 10px;     
+        }
+        .navbar a:hover{
+            background-color: rgb(75, 75, 92);
+            color: aqua;
+          border-radius: 4px;
+            text-shadow: 5px 5px 15px rgba(0, 0, rgb(108, 226, 241), 0.23px);
+        }
+
+        .contact form{
+            margin-top: 30px;
+            width: 400px;
+            margin: 50px auto;
+            border: 1px solid white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0px 0px 10px #60c2fa;
+            
+        }
+        label{
+            display: block;
+            margin-top: 20px;
+        }
+        
+        input, textarea, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 5px;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px;
+            background-color: green;
+            color: white;
+            border: none;
+            border-radius: 4px;
+        }
+        
+        .contact input:focus{
+            border: 2px solid lightblue;
+        }
+        .contact button{
+            display: block;
+            margin: 1rem auto 0 auto;
+            background-color:#007bf9;
+            color: white;
+            border: none;
+            padding: 0.7rem;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        .contact button:hover{
+            background-color: #005bf9;
+        }
+        .contact .media{
+            display: flex;
+            flex-direction: row;
+            gap: 2rem;
+            padding: 2rem;
+            bottom: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 2rem auto;
+            margin-bottom: 3rem;
+        }
+        .contact .media video ,
+        .contact .media iframe {
+            margin: 1rem 0 ;
+            max-width: 100%;
+            height: auto;
+            
+        }
+        
+         .footer {
+            background-color: #222;
+            padding: 10px 0;
+            text-align: center;
+            width: 100%;
+            position: fixed;
+            bottom: 0;
+            margin-top: 2rem;
+            }
+
+            .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+            }
+
+            .social-icon {
+            color: white;
+            font-size: 20px;
+            padding: 8px;
+            transition: color 0.3s ease;
+            text-decoration: none;
+            background-color: #444;
+            border-radius: 4px;
+            }
+
+            .social-icon:hover {
+            color: #1da1f2;
+            }
+             .social-icon span{
+                font-size: 0.01rem;
+
+            }
+            main{
+              animation-name: fadeup;
+              animation-duration: 1s;
+              animation-iteration-count: 1;
+              animation-timing-function: linear;
+        }
+        @keyframes fadeup{
+            0%{
+                opacity: 0;
+                transform: translateY(-10);
+            }
+        }
+             @media (max-width:768px){
+            h1{
+                font-size: 1.5rem;
+            }
+            .navbar ul{
+                display: flex;
+                justify-content: flex-end;
+                align-items: flex-end;
+                flex-wrap: wrap;
+                gap: 20px;
+                font-size: 0.7;
+                flex-direction: column;
+            }
+            .contact form{
+                width: 90%;
+                margin: 20px auto;
+                padding: 15px;
+            }
+
+            .contact  form label,
+            .contact form input ,
+            .contact form textarea{
+                font-size: 0.9rem;
+            }
+            .contact button {
+                width: 100%;
+                margin-top: 1rem;
+                font-size: 1rem;
+                left: 0;
+                position: static;
+            }
+            .media{
+                display: block;
+                align-items: center;
+                flex-direction: column;
+                margin: 1rem auto;
+            }
+            .media video,
+            .media iframe{
+                width: 90%;
+                height: auto;
+            }
+            .contact .media video ,
+            .contact .media iframe{
+                margin: 1rem auto;
+            }
+            .contact .media{
+                flex-direction: column;
+                align-items: center;
+                gap: 1rem;
+                margin-bottom: 2rem;
+            }
+            .footer{
+                padding: 6px 0;
+                font-size: 0.8rem;
+            }
+            .social-icon {
+                font-size: 16px;
+                padding: 6px;
+            }
+            .social-icons {
+                justify-content: center;
+                flex-direction: row;
+                gap: 0.5rem;
+            }
+            .footer p {
+                font-size: 0.7rem;
+                margin-top: 5px;
+            }
+        }
+        @media(max-width:384px){
+            .contact form{
+                 width: 95%;
+                 padding: 10px;
+            }
+            .contact form label ,
+            .contact form input,
+            .contact form textarea {
+                font-size: 0.85rem;
+            }
+            .contact button{
+                 padding: 10px;
+                font-size: 0.9rem;
+            }
+             video,iframe{
+                width: 200px;
+                height: 100px;
+      
+             }
+             .footer i{
+                height: 10px;
+                width: 20px;
+             }
+             .social-icon {
+                font-size: 14px ;
+                padding: 4px;
+             }
+             .footer p {
+                font-size: 0.6rem;
+             }
+   
+                
+        }
+        @media (max-width:96px){
+
+             form{
+                display: block;
+                width: 120px;
+                font-size: 12px;
+            }
+            .contact form ,label,input,textarea {
+                display: block;
+                flex-direction: column;
+
+                font-size: 0.55rem;
+
+                width: 40%;
+
+            }
+            button{
+                display: block;
+                flex-direction: column;
+                flex-wrap: wrap;
+                left: 20%;
+                padding: 4px;
+                font-size: 0.44;
+            }
+            .footer i{
+                display: block;
+                flex-wrap: wrap;
+                width: 10%;
+             
+            }
+            .contact video,
+            .contact iframe{
+                max-width: 100%;
+                height: auto;
+                border-radius: 4px;
+            }
+        }
